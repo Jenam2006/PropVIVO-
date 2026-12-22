@@ -1,0 +1,1 @@
+﻿interface IFFlyable { void fly(); }
